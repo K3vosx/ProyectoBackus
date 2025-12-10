@@ -1,0 +1,22 @@
+/* Aseguramos que la app ocupe toda la pantalla */
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+/* Ajustes para Modo Oscuro en Bootstrap */
+.bg-dark {
+  background-color: #212529 ;
+}
+
+.text-white {
+  color: #fff !important;
+}
+
+/* Scroll personalizado para la lista de arribos (opcional) */
+.card-body::-webkit-scrollbar {
+  width: 8px;
+}
+.card-body::-webkit-scrollbar-thumb {
+  background-color: #adb5bd;
+  border-radius: 4px;
+}
